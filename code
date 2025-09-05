@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>顶尖精英咨询服务</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+        }
+        .icon {
+            width: 60px;
+            height: 60px;
+            fill: currentColor;
+        }
+        .company-logo {
+            height: 40px;
+            filter: grayscale(100%);
+            transition: filter 0.3s ease-in-out;
+        }
+        .company-logo:hover {
+            filter: grayscale(0%);
+        }
+        .modal {
+            transition: opacity 0.3s ease-in-out;
+        }
+        .form-input {
+            transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #4f46e5;
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- 导航栏 -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800">精英咨询</a>
+            <div class="flex space-x-6 text-gray-600">
+                <a href="#services" class="hover:text-indigo-600 transition duration-300">服务</a>
+                <a href="#team" class="hover:text-indigo-600 transition duration-300">团队</a>
+                <a href="#booking" class="hover:text-indigo-600 transition duration-300">预约</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 英雄部分 -->
+    <main class="container mx-auto px-6 py-16 text-center">
+        <section class="mb-24">
+            <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                解锁你的职业和学术潜力
+            </h1>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                由来自世界顶尖公司和名校的精英团队，为你提供最专业的咨询服务。
+            </p>
+            <a href="#booking" class="bg-indigo-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-indigo-700 transition duration-300">
+                立即预约咨询
+            </a>
+        </section>
+
+        <!-- 服务部分 -->
+        <section id="services" class="mb-24">
+            <h2 class="text-4xl font-bold text-gray-800 mb-12">我们的服务</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <!-- 服务项1：职业咨询 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-2 transition duration-300">
+                    <svg class="icon mx-auto text-indigo-500 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 17H2a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h20a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2z"></path>
+                        <path d="M12 9v6"></path>
+                        <path d="M8 9v6"></path>
+                        <path d="M16 9v6"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-2">职业咨询</h3>
+                    <p class="text-gray-600">从职业规划到跳槽策略，为你量身定制。</p>
+                </div>
+                <!-- 服务项2：文书写作 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-2 transition duration-300">
+                    <svg class="icon mx-auto text-indigo-500 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <line x1="10" y1="9" x2="8" y2="9"></line>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-2">文书写作</h3>
+                    <p class="text-gray-600">学士/MBA申请文书，打造你的独家故事。</p>
+                </div>
+                <!-- 服务项3：面试准备 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-2 transition duration-300">
+                    <svg class="icon mx-auto text-indigo-500 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 14c.2-1 .7-2.7 2-4V2l3-1v6l-3 1"></path>
+                        <path d="M9 10c-1.4 1.1-1.4 3-2 5-1.1 2.3 0 4 .3 6H6c-.6-1.5-1-3-1-5 0-3.3 2.1-5.7 3.5-7"></path>
+                        <path d="M12 2v10"></path>
+                        <path d="M18 13c-1.4 1.1-1.4 3-2 5-1.1 2.3 0 4 .3 6h-.3c-.6-1.5-1-3-1-5 0-3.3 2.1-5.7 3.5-7"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-2">面试准备</h3>
+                    <p class="text-gray-600">模拟面试，行为问题，助你拿下梦中offer。</p>
+                </div>
+                <!-- 服务项4：NIW申请 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-2 transition duration-300">
+                    <svg class="icon mx-auto text-indigo-500 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M16.2 7.8l-4.4 4.4-2.8-2.8"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold mb-2">NIW申请</h3>
+                    <p class="text-gray-600">NIW申请材料指导，提高成功率。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 团队背景部分 -->
+        <section id="team" class="mb-24">
+            <h2 class="text-4xl font-bold text-gray-800 mb-12">团队背景</h2>
+            <div class="flex flex-wrap items-center justify-center gap-10">
+                <!-- Google logo -->
+                <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="Google Logo" class="company-logo">
+                <!-- UPenn logo -->
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/University_of_Pennsylvania_Seal_svg.svg" alt="University of Pennsylvania Logo" class="company-logo">
+                <!-- Goldman Sachs logo -->
+                <img src="https://cdn.iconscout.com/icon/free/png-256/goldman-sachs-1-285601.png" alt="Goldman Sachs Logo" class="company-logo">
+                <!-- Waymo logo -->
+                <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/logo-waymo.max-1000x1000.png" alt="Waymo Logo" class="company-logo">
+                <!-- Zoox logo -->
+                <img src="https://pbs.twimg.com/profile_images/1283626292398688257/J2d_2XyN_400x400.jpg" alt="Zoox Logo" class="company-logo">
+            </div>
+            <p class="text-xl text-gray-600 mt-12 max-w-2xl mx-auto">
+                我们的团队成员均毕业于顶尖名校，并曾在世界一流公司担任核心职位。我们深知行业内部的运作，能为你提供独到且实用的建议。
+            </p>
+        </section>
+
+        <!-- 预约表单部分 -->
+        <section id="booking" class="bg-white p-8 md:p-16 rounded-2xl shadow-xl max-w-3xl mx-auto">
+            <h2 class="text-4xl font-bold text-gray-800 mb-8 text-center">立即预约</h2>
+            <p class="text-gray-600 mb-8 text-center">请填写以下信息，我们的团队会尽快与你联系。</p>
+            <form id="booking-form" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-gray-700 font-semibold mb-2">姓名</label>
+                    <input type="text" id="name" name="name" class="form-input w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500" placeholder="你的姓名" required>
+                </div>
+                <div>
+                    <label for="email" class="block text-gray-700 font-semibold mb-2">邮箱</label>
+                    <input type="email" id="email" name="email" class="form-input w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500" placeholder="你的邮箱" required>
+                </div>
+                <div>
+                    <label for="service" class="block text-gray-700 font-semibold mb-2">感兴趣的服务</label>
+                    <select id="service" name="service" class="form-input w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500" required>
+                        <option value="">请选择...</option>
+                        <option value="career-consultation">职业咨询</option>
+                        <option value="essay-writing">文书写作 (学士/MBA)</option>
+                        <option value="interview-prep">面试准备</option>
+                        <option value="niw-application">NIW申请</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="message" class="block text-gray-700 font-semibold mb-2">你的具体需求</label>
+                    <textarea id="message" name="message" rows="4" class="form-input w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500" placeholder="请简要描述你的需求"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-indigo-600 text-white font-semibold py-3 rounded-lg shadow-md hover:bg-indigo-700 transition duration-300">
+                    提交预约
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <!-- 确认模态框 -->
+    <div id="confirmation-modal" class="fixed inset-0 bg-gray-900 bg-opacity-50 flex items-center justify-center opacity-0 pointer-events-none modal">
+        <div class="bg-white p-8 rounded-xl shadow-lg text-center w-full max-w-sm transform scale-95 transition duration-300">
+            <svg class="w-16 h-16 mx-auto text-green-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M9 12l2 2l4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 class="text-2xl font-bold mb-2">预约成功！</h3>
+            <p class="text-gray-600 mb-4">我们已收到你的信息，会尽快与你联系。</p>
+            <button id="close-modal-btn" class="bg-indigo-600 text-white font-semibold py-2 px-6 rounded-full hover:bg-indigo-700 transition duration-300">
+                确定
+            </button>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8 mt-16">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 精英咨询. 保留所有权利。</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const bookingForm = document.getElementById('booking-form');
+            const confirmationModal = document.getElementById('confirmation-modal');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+
+            bookingForm.addEventListener('submit', (e) => {
+                e.preventDefault(); // 阻止表单默认提交行为
+
+                // 获取表单数据
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const service = document.getElementById('service').value;
+                const message = document.getElementById('message').value;
+
+                // 在控制台打印数据，模拟数据提交
+                console.log('--- 表单提交数据 ---');
+                console.log('姓名:', name);
+                console.log('邮箱:', email);
+                console.log('服务:', service);
+                console.log('需求:', message || '无');
+
+                // 显示确认模态框
+                confirmationModal.classList.remove('opacity-0', 'pointer-events-none');
+                confirmationModal.classList.add('opacity-100');
+
+                // 重置表单
+                bookingForm.reset();
+            });
+
+            closeModalBtn.addEventListener('click', () => {
+                confirmationModal.classList.remove('opacity-100');
+                confirmationModal.classList.add('opacity-0', 'pointer-events-none');
+            });
+
+            // 点击模态框背景也关闭
+            confirmationModal.addEventListener('click', (e) => {
+                if (e.target === confirmationModal) {
+                    confirmationModal.classList.remove('opacity-100');
+                    confirmationModal.classList.add('opacity-0', 'pointer-events-none');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
